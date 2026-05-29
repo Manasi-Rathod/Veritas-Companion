@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(15, 118, 110, 0.18), transparent 32%),
+    linear-gradient(135deg, #f8f5ed 0%, #e9eef0 52%, #f8faf9 100%);
+  color: #17221f;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
